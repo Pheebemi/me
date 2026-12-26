@@ -51,11 +51,14 @@ export const featured = [
     links: [{ label: "Read the code", href: repo("scan-backend") }],
   },
   {
-    id: "raddai",
-    name: "Raddai LMS",
-    text: "The learning management system for Raddai Metropolitan School. Admins, staff, students and parents each get their own view of courses, enrolment, progress and fees.",
+    id: "laazeere",
+    name: "Laazeere Academy",
+    text: "The website and portal for a nursery, primary and secondary school in Jalingo. Families apply for admission online; students, parents and staff log in for results, attendance and fees.",
     stack: "Next.js, TypeScript, Django REST",
-    links: [{ label: "Read the code", href: repo("raddai-lms") }],
+    links: [
+      { label: "Visit the school site", href: "https://laazeereacademy.com" },
+      { label: "Read the code", href: repo("raddai-lms") },
+    ],
   },
   {
     id: "sms",
