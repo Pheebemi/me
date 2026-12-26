@@ -15,10 +15,10 @@ import Jamaa from "./plots/Jamaa";
 import Weather from "./plots/Weather";
 import Agents from "./plots/Agents";
 import Scan from "./plots/Scan";
-import Raddai from "./plots/Raddai";
+import Laazeere from "./plots/Laazeere";
 import Sms from "./plots/Sms";
 
-const PLOTS = { home: Home, jenjo: Jenjo, agriscan: AgriScan, jamaa: Jamaa, weather: Weather, agents: Agents, scan: Scan, raddai: Raddai, sms: Sms };
+const PLOTS = { home: Home, jenjo: Jenjo, agriscan: AgriScan, jamaa: Jamaa, weather: Weather, agents: Agents, scan: Scan, laazeere: Laazeere, sms: Sms };
 const NAMES = Object.fromEntries(featured.map((p) => [p.id, p.name]));
 const FOV = 24;
 

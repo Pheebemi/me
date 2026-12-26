@@ -43,7 +43,7 @@ const Book = ({ c, w = 2, ...rest }) => (
   </group>
 );
 
-const Raddai = () => (
+const Laazeere = () => (
   <group>
     <Soil top={C.lime} />
     <group position={[-1.1, 0, -0.9]}>
@@ -76,4 +76,4 @@ const Raddai = () => (
   </group>
 );
 
-export default Raddai;
+export default Laazeere;

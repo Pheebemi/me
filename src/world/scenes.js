@@ -16,7 +16,7 @@ export const LAYOUT = {
   home: cell(1, 1),
   agents: cell(0, 1),
   scan: cell(1, 0),
-  raddai: cell(0, 0),
+  laazeere: cell(0, 0),
   sms: cell(2, 2),
 };
 
@@ -40,7 +40,7 @@ export const SCENES = {
   weather: plot("weather", "#93d3f5", 0.62, { lift: 1.9 }),
   agents: plot("agents", "#d5bdfb", 0.79, { el: 0.82, lift: 0.4 }),
   scan: plot("scan", "#a9e3cf", 0.45),
-  raddai: plot("raddai", "#ffb1c8", 0.98),
+  laazeere: plot("laazeere", "#ffb1c8", 0.98),
   sms: plot("sms", "#a7bbff", 0.68, { lift: 2 }),
   more: { sky: "#f1eefc", ink: INK, light: LIGHT.day, at: [0, 0, 0], lift: 0, az: 0.79, el: 0.7, fit: 34, empty: true },
   experience: { sky: "#3a2464", ink: PAPER, light: LIGHT.dusk, at: [0, 0, ROAD_Z], lift: 1.9, az: 1.33, el: 0.36, fit: 12.5, tall: 0.7, road: true },
